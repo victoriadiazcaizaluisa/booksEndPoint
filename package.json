@@ -15,7 +15,7 @@
         "test": "echo"
     },
     "engines": {
-        "node": "18.x"
+        "node": "20.x"
     },
     "dependencies": {
         "express": "^5.2.1",
